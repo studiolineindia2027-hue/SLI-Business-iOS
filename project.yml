@@ -1,1 +1,21 @@
+name: SLIBusiness
 
+options:
+  deploymentTarget:
+    iOS: "16.0"
+
+targets:
+  SLIBusiness:
+    type: application
+    platform: iOS
+    sources:
+      - SLIBusiness
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.studiolineindia.business
+        PRODUCT_NAME: SLIBusiness
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: SLI Business
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
